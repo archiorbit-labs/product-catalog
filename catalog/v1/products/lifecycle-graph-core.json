@@ -11,5 +11,25 @@
   "links": { "website": "https://archiorbitlabs.com" },
   "capabilities": ["lifecycle.events", "topology.projection", "timeline.projection", "dependency.analysis", "blast-radius", "drift.evidence"],
   "integrations": [{ "productId": "archifabric", "relationship": "recommended-producer" }],
-  "latestRelease": { "version": "0.1.0-alpha.1", "channel": "alpha", "status": "announced", "minimumArchiConsoleVersion": "0.1.0-alpha.1", "artifacts": [] }
+  "latestRelease": {
+    "version": "0.1.0-alpha.1",
+    "channel": "alpha",
+    "status": "installable",
+    "minimumArchiConsoleVersion": "0.1.0-alpha.1",
+    "artifacts": [
+      {
+        "id": "lifecycle-graph-core-win32-x64",
+        "status": "installable",
+        "platform": "win32",
+        "architecture": "x64",
+        "format": "zip",
+        "url": "https://github.com/archiorbit-labs/product-releases/releases/download/lifecycle-graph-core-v0.1.0-alpha.1/LifecycleGraph-0.1.0-alpha.1-win32-x64.zip",
+        "size": 36606619,
+        "sha256": "beedd7207a4a2328bdcc1b8329ba1b0d73c58a105c5e6cfe7d3720303bac47e1",
+        "descriptorUrl": "https://github.com/archiorbit-labs/product-releases/releases/download/lifecycle-graph-core-v0.1.0-alpha.1/runtime-bundle-descriptor.json",
+        "sbomUrl": "https://github.com/archiorbit-labs/product-releases/releases/download/lifecycle-graph-core-v0.1.0-alpha.1/LifecycleGraph-0.1.0-alpha.1.spdx.json",
+        "provenanceUrl": "https://github.com/archiorbit-labs/product-releases/releases/download/lifecycle-graph-core-v0.1.0-alpha.1/LifecycleGraph-0.1.0-alpha.1.provenance.json"
+      }
+    ]
+  }
 }
